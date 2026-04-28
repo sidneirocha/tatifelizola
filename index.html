@@ -254,6 +254,12 @@
     }
 
     .btn-primary {
+      --btn-bg: hsl(var(--secondary));
+      --btn-fg: hsl(var(--secondary-foreground));
+      --btn-border: hsl(var(--border));
+    }
+
+    .hero .action-grid .btn:hover {
       --btn-bg: hsl(var(--accent));
       --btn-fg: hsl(var(--accent-foreground));
       --btn-border: hsl(var(--accent) / 0.88);
